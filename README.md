@@ -15,11 +15,7 @@ How do the results compare across the four countries?
 Dataset
 I obtained the data from the World Health Organization's Global Health Observatory.
 The analysis covers four countries:
-Country Code
-Canada  CAN
-United States USA
-United Kingdom GBR
-China   CHN
+Canada (CAN), United States (USA) United Kingdom (GBR) China (CHN)
 
 I organised the data into separate datasets for males and females.
 
